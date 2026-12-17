@@ -1,0 +1,3 @@
+[mcp_servers.codebase-index]
+command = 'D:\Project\social-data-scanner\.codex\tools\codebase-index\.venv\Scripts\codebase-index.exe'
+args = ['mcp', '--root', 'D:\Project\social-data-scanner']

@@ -1,0 +1,13 @@
+
+# codebase-index cache (machine-local; do not commit)
+.claude/cache/codebase-index/
+
+# Local Codebase Index source and environment (machine-local)
+.codex/tools/codebase-index/
+
+node_modules/
+dist/
+build/
+.env
+.env.*
+!.env.example

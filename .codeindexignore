@@ -1,0 +1,24 @@
+# Local/generated dependencies and build output
+node_modules/
+dist/
+build/
+coverage/
+.git/
+.codex/tools/codebase-index/
+.claude/cache/codebase-index/
+
+# Credentials and local/private user data
+.env
+.env.*
+**/.env*
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite*
+*.db
+*.db-*
+data/
+backups/
+exports/
+private/

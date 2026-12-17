@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Social Data Scanner",
+  "version": "0.1.0",
+  "description": "Quản lý nguồn Facebook và dữ liệu được cấp quyền.",
+  "permissions": ["identity", "storage"],
+  "host_permissions": ["https://graph.facebook.com/*"],
+  "action": {
+    "default_popup": "index.html?view=popup",
+    "default_title": "Social Data Scanner"
+  }
+}
